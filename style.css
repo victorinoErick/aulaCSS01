@@ -1,0 +1,15 @@
+.card{
+	    width: 500px;
+    height: fit-content;
+    background-color: aliceblue;
+    border-radius: 20px;
+    border: solid 2px rgb(43, 83, 115);
+    margin: 20px;
+    padding: 40px;
+}
+span{
+	color: navy;
+}
+span{
+    font-style: italic;
+}
